@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `make check-docker` runs the full CI gate (fmt, clippy, tests, MSRV) inside an
   Ubuntu 24.04 container from `packaging/Dockerfile.test`, so the project can be
   verified on machines without the GTK 4 development libraries.
+- Dependencies refreshed, including `zip` 8 → 9. `zip` is locked at 9.7.3, the
+  last release that builds on the declared MSRV (9.8 needs Rust 1.89).
 
 ## [0.4.1] - 2026-08-10
 
