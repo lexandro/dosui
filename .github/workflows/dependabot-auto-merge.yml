@@ -4,7 +4,7 @@ name: Dependabot auto-merge
 # manual on purpose — only patch releases are safe to land unreviewed.
 #
 # What makes an unreviewed merge safe is branch protection on main, not this
-# file: both "fmt · clippy · test · build" and "MSRV (1.88)" are required, and
+# file: both "fmt · clippy · test · build" and "MSRV" are required, and
 # `strict` is on, so the branch must be up to date before it can merge. That
 # last part is what makes the passing run meaningful — a squash of an
 # up-to-date branch has the same tree CI just tested. Without strict, a PR

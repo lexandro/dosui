@@ -61,9 +61,11 @@ jobs:
 
   # Guards the `rust-version` in Cargo.toml. Without this the declared MSRV
   # drifts silently as dependencies raise theirs (it had slipped from 1.80 to a
-  # real 1.88 unnoticed).
+  # real 1.88 unnoticed). The job name carries no version on purpose: it is a
+  # required status check on main, so a versioned name would force a branch
+  # protection edit on every MSRV bump.
   msrv:
-    name: MSRV (1.88)
+    name: MSRV
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -74,7 +76,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends libgtk-4-dev
 
       - name: Install Rust toolchain
-        uses: dtolnay/rust-toolchain@1.88
+        uses: dtolnay/rust-toolchain@1.89
 
       - name: Cache cargo registry and build artifacts
         uses: Swatinem/rust-cache@v2

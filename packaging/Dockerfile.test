@@ -39,7 +39,7 @@ ENV RUSTUP_HOME=/usr/local/rustup \
 RUN curl -sSf https://sh.rustup.rs \
       | sh -s -- -y --no-modify-path --default-toolchain stable \
           --component rustfmt --component clippy \
-    && rustup toolchain install 1.88 --component rustfmt --component clippy \
+    && rustup toolchain install 1.89 --component rustfmt --component clippy \
     && chmod -R a+w "$RUSTUP_HOME" "$CARGO_HOME"
 
 WORKDIR /work
