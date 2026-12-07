@@ -22,7 +22,7 @@ appsdir  := $(DESTDIR)$(PREFIX)/share/applications
 iconbase := $(DESTDIR)$(PREFIX)/share/icons/hicolor
 metadir  := $(DESTDIR)$(PREFIX)/share/metainfo
 
-MSRV        := 1.88
+MSRV        := 1.89
 DOCKER      ?= docker
 DOCKER_IMAGE := dosui-ci
 

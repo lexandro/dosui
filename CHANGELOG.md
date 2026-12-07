@@ -7,12 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **MSRV is now 1.89**, required by `zip` 9.8+. Holding `zip` back would mean
+  missing fixes in the archive parser for no gain: dosui ships as an AppImage,
+  so the MSRV only constrains people building from source.
+
 ### Internal
 - `make check-docker` runs the full CI gate (fmt, clippy, tests, MSRV) inside an
   Ubuntu 24.04 container from `packaging/Dockerfile.test`, so the project can be
   verified on machines without the GTK 4 development libraries.
-- Dependencies refreshed, including `zip` 8 → 9. `zip` is locked at 9.7.3, the
-  last release that builds on the declared MSRV (9.8 needs Rust 1.89).
+- Dependencies refreshed, including `zip` 8 → 9.9.
 
 ## [0.4.1] - 2026-08-10
 
